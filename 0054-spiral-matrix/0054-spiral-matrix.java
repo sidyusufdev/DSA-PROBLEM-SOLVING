@@ -17,12 +17,12 @@ class Solution {
                 ans.add(matrix[sr][j]);
             }
 
-            // Right boundary
+            // Right boundary for matric
             for (int i = sr + 1; i <= er; i++) {
                 ans.add(matrix[i][ec]);
             }
 
-            // Bottom boundary
+            // Bottom boundary for matrix
             if (sr < er) {
                 for (int j = ec - 1; j >= sc; j--) {
                     ans.add(matrix[er][j]);
