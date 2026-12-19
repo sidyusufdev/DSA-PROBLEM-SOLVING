@@ -8,7 +8,7 @@ class Solution {
 
         int start = 0;
         int end = 0;
-
+// yhan pe loop ka use krre hai 
         for (int i = 0; i < s.length(); i++) {
 
             // Odd length palindrome
