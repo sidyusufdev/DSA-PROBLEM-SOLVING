@@ -8,7 +8,7 @@ class Solution {
 
         int original = x;
         int reverse = 0;
-
+// yhan pe condition check jl raha hai 
         while (x != 0) {
             int digit = x % 10;
 
