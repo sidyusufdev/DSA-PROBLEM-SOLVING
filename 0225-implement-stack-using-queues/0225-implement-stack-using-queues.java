@@ -4,7 +4,7 @@ class MyStack {
 
     Queue<Integer> q1 = new LinkedList<>();
     Queue<Integer> q2 = new LinkedList<>();
-
+// yha n pe classs bnaya jaa rha hai 
     public MyStack() {
     }
 
