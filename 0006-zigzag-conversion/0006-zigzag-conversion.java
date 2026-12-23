@@ -32,7 +32,7 @@ class Solution {
             row += direction;
         }
 
-        // Combine all rows
+        // saare rows ko combine krenge yhan pe 
         StringBuilder answer = new StringBuilder();
 
         for (StringBuilder r : rows) {
