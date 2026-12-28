@@ -3,7 +3,7 @@ class Solution {
 
         ListNode dummy = new ListNode(0);
         ListNode current = dummy;
-
+// merge krre hai two sorted aaray ko 
         while (list1 != null && list2 != null) {
 
             if (list1.val <= list2.val) {
