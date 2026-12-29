@@ -8,7 +8,7 @@ class Solution {
 
         while (left < right) {
 
-            // Width
+            // Width nikal rhe hai 
             int width = right - left;
 
             // Chhoti wall ki height
